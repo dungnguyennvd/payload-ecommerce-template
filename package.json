@@ -55,7 +55,7 @@
     "@react-email/components": "0.0.32",
     "@stripe/stripe-js": "^7.5.0",
     "@tanstack/react-table": "^8.21.3",
-    "axios": "^1.10.0",
+    "axios": "^1.12.0",
     "babel-plugin-react-compiler": "19.0.0-beta-55955c9-20241229",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
